@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: Arial, "Microsoft YaHei", sans-serif;
+  background: #f6f7fb;
+  color: #222;
+}
+
+header {
+  padding: 80px 20px;
+  text-align: center;
+  background: #111827;
+  color: white;
+}
+
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #666;
+}
